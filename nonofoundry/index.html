@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>NonoFoundry — MeOnMesh</title>
+  <meta name="description" content="An iPhone color nonogram game by MeOnMesh. Solve picture pieces to uncover the artwork.">
+  <link rel="canonical" href="https://jolie1204.github.io/nonofoundry/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    main { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem 4rem; }
+    main section { padding: 3rem 0 2rem; scroll-margin-top: 1rem; }
+    main section + section { border-top: 1px solid var(--line); }
+    .title { font-family: Georgia, serif; font-weight: 400; font-size: clamp(2rem,5vw,3.5rem); line-height: 1.16; letter-spacing: -.025em; margin: 0 0 1rem; }
+    .identity { display: flex; gap: 1rem; align-items: center; margin-bottom: 1.5rem; }
+    .identity img { width: 66px; height: 66px; border-radius: 15px; }
+    .identity .title, .identity p { margin: 0; }
+    .date { color: var(--muted); }
+    main h3 { margin: 1.6rem 0 .5rem; font-size: 1.2rem; }
+    main p { line-height: 1.75; overflow-wrap: anywhere; }
+    .page-links { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
+    .page-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); }
+    [lang="ko"] { word-break: keep-all; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header wrap">
+  <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">m<span>·</span></span>MeOnMesh</a>
+  <nav aria-label="Language"><a href="#en" lang="en">English</a><a href="#ko" lang="ko">한국어</a></nav>
+</header>
+<main id="main">
+<section id="en" lang="en" aria-labelledby="title-en">
+<div class="identity"><img src="data:image/png;base64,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" alt="" width="76" height="76"><div><h1 id="title-en" class="title">NonoFoundry</h1><p class="date">An iPhone game in development.</p></div></div>
+<p>What’s hiding in the workshop? Read the clues along each row and column, fill in the colored squares, then uncover the artwork to see where your finished piece belongs.</p>
+<p>The first workshop has four 16×16 puzzles. Paint by touch or select a cell with the directional pad. In the gallery, 20 paintings each have sixteen smaller 8×8 puzzles.</p>
+<p>Play in English or Korean. Progress is saved on your device. The game includes banners and optional rewarded ads.</p>
+<nav class="page-links" aria-label="NonoFoundry pages"><a href="/nonofoundry/privacy/#en">Privacy policy</a> <a href="/nonofoundry/support/#en">Support</a></nav>
+</section>
+<section id="ko" lang="ko" aria-labelledby="title-ko">
+<div class="identity"><div><h2 id="title-ko" class="title">노노파운드리</h2><p class="date">iPhone용으로 개발 중인 게임입니다.</p></div></div>
+<p>작업실에 놓인 물건을 숫자와 몇 가지 색으로 알아볼 수 있을까요? 행과 열의 단서를 읽고 칸을 칠해 보세요. 조각을 완성한 후 원화를 열면 그림 속 어디에 있었는지 알 수 있습니다.</p>
+<p>첫 작업실에는 16×16 퍼즐 네 조각이 있습니다. 직접 칸을 누르거나 방향 버튼으로 골라 칠할 수 있습니다. 그림 모음에서는 그림 20장이 각각 8×8 퍼즐 16개로 나뉩니다.</p>
+<p>한국어와 영어로 플레이할 수 있습니다. 진행 기록은 기기에 저장됩니다. 게임에는 배너와 선택형 보상 광고가 있습니다.</p>
+<nav class="page-links" aria-label="노노파운드리 페이지"><a href="/nonofoundry/privacy/#ko">개인정보 처리방침</a> <a href="/nonofoundry/support/#ko">지원</a></nav>
+</section>
+</main>
+</body>
+</html>
