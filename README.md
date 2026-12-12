@@ -366,4 +366,6 @@ entries are based on local power checks and mark Wi-Fi setup unverified.
 Verified the FAQ anchor and layout in mobile Chromium at 320px and 360px in
 light mode and 390px in dark mode. All three Google Play links resolve to the
 same package URL. A mobile tap opened the public listing with HTTP 200.
-Source was based on published `7c5b496`. Publication is awaiting Harry's review.
+Harry approved publishing this FAQ. Pages built candidate `dbe4cdd` on `main`.
+At 16:30:50 PST on December 11, the public HTML and shared seller file matched
+the candidate byte-for-byte. The same mobile checks passed against the live site.
