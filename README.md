@@ -351,3 +351,19 @@ Publication evidence is recorded below.
 - The six-page detail improvement and public deployment are complete. The stated
   browser/device audit limits still apply. Later documentation-only commits do
   not change the exact deployed-source reference above.
+
+## Wemo Controller Wi-Fi FAQ draft · December 11, 2026
+
+Reviewed against the public US Google Play copy and Android 4.4.1 (46). The
+English FAQ covers local control for devices already on the home network,
+experimental setup for compatible older devices broadcasting setup Wi-Fi, and
+steps to recover discovery. It retains the warning to avoid factory-resetting a
+working device. Each listed model and firmware names the observed hardware check.
+The Mini setup record used Android Wi-Fi settings and independent rediscovery.
+The automatic setup-network connection did not succeed in that trial. Other
+entries are based on local power checks and mark Wi-Fi setup unverified.
+
+Verified the FAQ anchor and layout in mobile Chromium at 320px and 360px in
+light mode and 390px in dark mode. All three Google Play links resolve to the
+same package URL. A mobile tap opened the public listing with HTTP 200.
+Source was based on published `7c5b496`. Publication is awaiting Harry's review.

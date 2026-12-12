@@ -107,13 +107,26 @@ No cloud account. Your device data stays on your phone.
     <h3>Is there a Wemo app alternative after the shutdown?</h3>
     <p>Yes. Wemo Controller is a free Android alternative that controls Wemo devices locally, without Belkin's cloud.</p>
     <h3>Do my Wemo devices still work after January 31, 2026?</h3>
-    <p>If they are still connected to your home Wi-Fi, yes — they respond to local network commands even though the official app is gone. Do not factory-reset them: Wi-Fi setup requires the discontinued app.</p>
-    <h3>Can I control Wemo devices without the Wemo app?</h3>
-    <p>Yes. Your phone just needs to be on the same Wi-Fi or LAN as the devices. The app does not provide control from outside your home network.</p>
+    <p>Compatible devices that are already on your home network can still be controlled locally without the official Wemo app. Connect your Android phone to the same home Wi-Fi or LAN. Wemo Controller works within your home network. <strong>Do not factory-reset a working device.</strong> A reset erases its Wi-Fi settings, and getting it back online depends on the device and firmware.</p>
+    <h3>Can I set up a Wemo on a new Wi-Fi network?</h3>
+    <p>Wemo Controller 4.4.1 has experimental Wi-Fi setup for some older Wemo devices that are already broadcasting a temporary Wemo setup network. In the app, open <strong>+ Add → Add Wemo device</strong> and review the setup warning before opting in. If Android cannot join the temporary network from the app, use <strong>Open Wi-Fi Settings</strong>, join the Wemo network, and return to the app. After sending the setup, reconnect your phone to your home Wi-Fi and scan for the same device. If setup is unconfirmed, check for the device before trying again.</p>
+    <h3>What if the app cannot find my Wemo?</h3>
+    <ol>
+      <li>Check that the Wemo has power and that your phone and Wemo are on the same home network. Guest Wi-Fi or router device isolation can keep them apart. Temporarily pause a VPN if it blocks local traffic.</li>
+      <li>Allow local network access if Android asks. If you previously denied it, look for <strong>Nearby devices</strong> in Android's app permissions. In Wemo Controller, open <strong>+ Add → Scan local network</strong>.</li>
+      <li>If the device still does not appear, try <strong>Search nearby</strong> under <strong>Nearby older Wemo devices</strong> for older Insight plugs and first-generation switches. If your router shows the Wemo's current local IP address, use <strong>Find device by IP</strong>. If the router no longer sees the device, check its Wi-Fi connection before considering setup.</li>
+    </ol>
     <h3>Does it work with Alexa or Google Home voice control?</h3>
-    <p>No. Voice integrations depended on Belkin's cloud services and stopped working with the shutdown.</p>
+    <p>Wemo Controller provides local controls in the Android app and does not include Alexa or Google Home voice control.</p>
     <h3>Which devices are supported?</h3>
-    <p>Compatible legacy Wemo smart plugs, light switches, dimmers, and Insight models. Support depends on the device model, firmware, and available local services.</p>
+    <p>These model and firmware combinations have recorded hardware checks as of December 2026. Each entry lists what was observed.</p>
+    <ul>
+      <li><strong>Wemo Mini (SNSV2), 2.00.13489 DVT:</strong> Joined home Wi-Fi using experimental setup after manually joining the temporary Wemo network in Android settings. The device was found again on the home network. The automatic connection to the setup network did not succeed in that check.</li>
+      <li><strong>Wemo Insight (InsightV2), 2.00.11532 EVT:</strong> Local on/off commands and device-reported state verified. Wi-Fi setup unverified.</li>
+      <li><strong>Wemo Light Switch (LightV2), 2.00.11803 DVT:</strong> Local on/off commands and device-reported state verified. Wi-Fi setup unverified.</li>
+      <li><strong>Wemo Dimmer, 2.00.13493 DVT and 2.00.13473 DVT:</strong> Local on/off commands and device-reported state verified. Wi-Fi setup unverified.</li>
+    </ul>
+    <p>Other model and firmware combinations are unverified in this list. Results depend on the device's local services and your home network.</p>
     <h2>Privacy</h2>
     <p>Local device names, IP addresses, rooms, and troubleshooting details stay on your phone unless you choose to share diagnostics. The app does not send your Wemo device data to a developer-operated server. The app contains Google-served ads; basic local control remains free and ad loading does not block your controls.</p>
     <h2>Support</h2>
