@@ -369,3 +369,17 @@ same package URL. A mobile tap opened the public listing with HTTP 200.
 Harry approved publishing this FAQ. Pages built candidate `dbe4cdd` on `main`.
 At 16:30:50 PST on December 11, the public HTML and shared seller file matched
 the candidate byte-for-byte. The same mobile checks passed against the live site.
+
+### December 14, 2026 · Wemo Mini support draft
+
+The public 4.4.1 instructions retain manual recovery and the warning against
+resetting a working device. The draft distinguishes the recorded manual test
+from an isolated Galaxy S20+ 4.4.2 development run on the same SNSV2 firmware
+2.00.13489 DVT. Android prompted for the temporary network. After one setup
+confirmation the app found the same Mini on home Wi-Fi. No other combination
+has been promoted. See Android qualification evidence for the test limits.
+
+Local Chromium mobile checks at 320, 360 and 390 CSS px passed with no
+horizontal overflow, all three Play URLs matched, and a link opened the
+correct live store listing. The pre-edit public page matched origin/main
+3af966f. Draft only. Publication HOLD pending review, no seller file change.

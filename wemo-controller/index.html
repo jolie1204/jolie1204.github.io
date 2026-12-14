@@ -109,7 +109,7 @@ No cloud account. Your device data stays on your phone.
     <h3>Do my Wemo devices still work after January 31, 2026?</h3>
     <p>Compatible devices that are already on your home network can still be controlled locally without the official Wemo app. Connect your Android phone to the same home Wi-Fi or LAN. Wemo Controller works within your home network. <strong>Do not factory-reset a working device.</strong> A reset erases its Wi-Fi settings, and getting it back online depends on the device and firmware.</p>
     <h3>Can I set up a Wemo on a new Wi-Fi network?</h3>
-    <p>Wemo Controller 4.4.1 has experimental Wi-Fi setup for some older Wemo devices that are already broadcasting a temporary Wemo setup network. In the app, open <strong>+ Add → Add Wemo device</strong> and review the setup warning before opting in. If Android cannot join the temporary network from the app, use <strong>Open Wi-Fi Settings</strong>, join the Wemo network, and return to the app. After sending the setup, reconnect your phone to your home Wi-Fi and scan for the same device. If setup is unconfirmed, check for the device before trying again.</p>
+    <p>Wemo Controller 4.4.1 has experimental Wi-Fi setup for some older Wemo devices that are already broadcasting a temporary Wemo setup network. In the app, open <strong>+ Add → Add Wemo device</strong> and review the setup warning before opting in. If Android cannot join the temporary network from the app, use <strong>Open Wi-Fi Settings</strong>, join the Wemo network, and return to the app. After sending the setup, reconnect your phone to your home Wi-Fi and scan for the same device. If the result is unclear, do not send your Wi-Fi details again right away. Follow the discovery steps below first.</p>
     <h3>What if the app cannot find my Wemo?</h3>
     <ol>
       <li>Check that the Wemo has power and that your phone and Wemo are on the same home network. Guest Wi-Fi or router device isolation can keep them apart. Temporarily pause a VPN if it blocks local traffic.</li>
@@ -121,7 +121,7 @@ No cloud account. Your device data stays on your phone.
     <h3>Which devices are supported?</h3>
     <p>These model and firmware combinations have recorded hardware checks as of December 2026. Each entry lists what was observed.</p>
     <ul>
-      <li><strong>Wemo Mini (SNSV2), 2.00.13489 DVT:</strong> Joined home Wi-Fi using experimental setup after manually joining the temporary Wemo network in Android settings. The device was found again on the home network. The automatic connection to the setup network did not succeed in that check.</li>
+      <li><strong>Wemo Mini (SNSV2), 2.00.13489 DVT:</strong> In our earlier test, we joined the temporary Wemo network manually in Android settings and found the Mini again on home Wi-Fi. A later test on a Galaxy S20+ with a development build also succeeded using the Android connection prompt. The app found the same Mini automatically on home Wi-Fi. That automatic check is not part of 4.4.1.</li>
       <li><strong>Wemo Insight (InsightV2), 2.00.11532 EVT:</strong> Local on/off commands and device-reported state verified. Wi-Fi setup unverified.</li>
       <li><strong>Wemo Light Switch (LightV2), 2.00.11803 DVT:</strong> Local on/off commands and device-reported state verified. Wi-Fi setup unverified.</li>
       <li><strong>Wemo Dimmer, 2.00.13493 DVT and 2.00.13473 DVT:</strong> Local on/off commands and device-reported state verified. Wi-Fi setup unverified.</li>
