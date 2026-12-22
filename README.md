@@ -369,3 +369,12 @@ same package URL. A mobile tap opened the public listing with HTTP 200.
 Harry approved publishing this FAQ. Pages built candidate `dbe4cdd` on `main`.
 At 16:30:50 PST on December 11, the public HTML and shared seller file matched
 the candidate byte-for-byte. The same mobile checks passed against the live site.
+
+## Smart Home Status privacy update · December 22, 2026
+
+Documented local schedule reads, the effect of a clock change and the
+optional 1.3.1 Home settings transfer. Reviewed the data fields, reusable
+codes, device matching, clipboard retention and background behavior against
+the iOS implementation at 78c727f. HTML parsing and paragraph and heading
+balance passed. The seller file is unchanged. Verify the deployed policy
+against the source before the app upload.

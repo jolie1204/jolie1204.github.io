@@ -42,7 +42,7 @@
 <body>
   <main>
     <h1>Privacy Policy for Smart Home Status</h1>
-    <p><strong>Effective date:</strong> November 3, 2026</p>
+    <p><strong>Effective date:</strong> December 22, 2026</p>
 
     <p>Smart Home Status is the owner-selected release name for the app previously called Local UPnP Things. This policy continues to cover the same iOS app and its existing installation identity.</p>
 
@@ -65,6 +65,14 @@
     <p>You can create app-local groups containing supported local Wemo devices and explicitly export or import their configuration as JSON files. Groups store a group identifier and name, ordered member names and model hints, exact Wemo device identities (UDNs), and an optional group favorite. These groups remain separate from Apple Home accessories, scenes and checklists. Importing a group never sends a power or setup command; you review matching devices and choose what to save.</p>
     <p>Exporting shares group identifiers and names, member names and model hints, ordered UDNs, a source collection label (currently “Local network”), the export time, file format kind and version, and, only if selected, group favorites. The format does not export device power state, control rules, Wi-Fi or settings passwords, credentials, Apple Home permissions or advertising choices. Names and UDNs may reveal information about your home. You choose the file destination and recipients; anyone receiving the file can read its contents.</p>
     <p>The app does not send these group configurations to a developer-operated server or advertising service. App-local group storage uses iOS file protection and may be included in device backups. Exported files are stored in the Files location you select and may be synced by that file provider under its own settings and policies. Deleting a group or uninstalling the app does not remove exported files, recipient copies or backups; manage those copies with the relevant file, backup or recipient controls.</p>
+
+    <h2>Device schedules and time</h2>
+    <p>Starting with version 1.3, you can read schedules stored on compatible devices over your local network. A schedule can reveal when you use an appliance. The app does not send these schedules to us or to advertising services. In version 1.3.1, you can review the time and UTC offset before sending a clock change to a supported device. Changing its clock can affect when existing schedules run.</p>
+
+    <h2>Optional Home settings sharing in version 1.3.1 and later</h2>
+    <p>You can share room names, local nicknames and favorites for selected devices as a QR code or text. Each code includes a randomized tag derived from each selected device identifier so the receiving app can match devices it already knows. The app leaves out device addresses, Wi-Fi passwords and Matter pairing codes.</p>
+    <p>Anyone with the code can read or reuse it and check whether a known or guessed device identifier matches a tag. Share it only with people you trust. Review the proposed changes before saving. Only the local settings you select change. Sharing leaves Apple Home, Google Home and the physical devices unchanged.</p>
+    <p>We do not send these codes to advertising services or a developer server. On iPhone and iPad, leaving the app for the background clears the pending transfer from the app. The system clipboard, QR readers and other apps or services you use may keep copies.</p>
 
     <h2>Information stored on your device</h2>
     <p>Your app-local checklists store a list identifier and title, exact home/accessory/service/characteristic references and desired Boolean power goals. The checklist folder is excluded from backup and uses iOS complete file protection and restricted file permissions. Current Home names, live responses, capabilities, reports, correction selections and approvals are not saved in that checklist store or synchronized by an app-operated cloud service.</p>
