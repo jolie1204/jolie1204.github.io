@@ -378,3 +378,16 @@ codes, device matching, clipboard retention and background behavior against
 the iOS implementation at 78c727f. HTML parsing and paragraph and heading
 balance passed. The seller file is unchanged. Verify the deployed policy
 against the source before the app upload.
+
+## Puzzle privacy policies · December 23, 2026
+
+GO for the English and Korean privacy pages on GitHub Pages (main, root).
+[PaperWisp](paperwisp-privacy/), [PetalTrio](petaltrio-privacy/) and
+[TideTint](tidetint-privacy/) cover local saves, consent checks, iOS tracking
+choices, advertising data, disabled progress reporting and contact by email.
+
+Compared each policy with its game’s storage and advertising code. Checked the
+HTML, language anchors, local assets, contact links and all 16 external
+references. The shared seller file matched the live site before publication.
+The scope is limited to these policies. Store releases and live advertising
+remain on hold.
