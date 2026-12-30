@@ -48,12 +48,12 @@
 <body>
   <main>
     <h1>Privacy Policy for Glass Skin Routine</h1>
-    <p><strong>Effective date:</strong> October 7, 2026</p>
+    <p><strong>Effective date:</strong> December 29, 2026</p>
 
     <p>Glass Skin Routine is a K-beauty focus, ingredient, layering, local Shelf, and read-only Daily routine helper app for Android and iOS.</p>
 
     <h2>Information stored on your device</h2>
-    <p>Glass Skin Routine stores app data locally on your device. Skincare data remains local. The app has no account, login, analytics SDK or developer-operated tracking SDK. Optional feedback uses a separate developer-operated server.</p>
+    <p>Glass Skin Routine stores your skincare data locally. The app has no account or login. If you choose to send feedback, your message goes to our server. Please leave personal or health details out of your message. Google’s advertising and measurement services are described below.</p>
     <p>Local data may include your selected skin goal or focus state, product names you add to Shelf, product category, optional product note, morning/evening usage flags, product timestamps, ingredient family IDs reserved for future local use, and a local legacy migration marker.</p>
     <p>The current local storage keys include <code>glass_skin_saved_tray_v1</code>, <code>glass_skin_shelf_products_v1</code>, <code>glass_skin_shelf_recovery_v1</code>, <code>glass_skin_saved_guides_v1</code>, and <code>glass_skin_legacy_migration_v1</code>.</p>
 
@@ -65,16 +65,20 @@
 
     <h2>Ads and consent</h2>
     <p>The app is a free app supported by Google Mobile Ads banner ads. It includes the Google Mobile Ads SDK and Google's User Messaging Platform consent flow.</p>
-    <p>Google Mobile Ads and UMP may process device, advertising, consent, diagnostic, and ad delivery information according to Google's advertising and privacy policies. Glass Skin Routine does not intentionally send your Shelf product names, product notes, selected focus, or Daily routine helper contents to a developer-operated server, and it does not intentionally pass those Shelf/focus details to the ad SDK.</p>
-    <p>Where required, the app may show a consent message before requesting ads. If consent or ad initialization fails, the app should continue to work and may simply show no banner.</p>
+    <p>Google’s User Messaging Platform (UMP) may contact Google before you make a choice to check which consent message applies. Where available, use Ad privacy choices on the home screen to review or change your selection.</p>
+    <p>Google Mobile Ads may collect and share your IP address, approximate location inferred from it, device or advertising identifiers, interactions with the app and ads, crash reports and performance data. Google uses this information for advertising, measurement, analytics and fraud prevention. We do not send your Shelf entries, focus choices, searches or routine contents to Google’s ad services.</p>
+    <p>On Android, ads require permission from UMP. If a consent update fails, UMP may still allow ads based on your previous choices.</p>
+    <p>On iOS version 2.2.0, the app does not request Apple’s tracking permission. Regional consent messages may still appear.</p>
+    <p>On iOS starting with version 2.3.0, opening Guide or Shelf or changing ad privacy choices may trigger Apple’s tracking permission request if regional choices permit personalized advertising. With permission, Google may use the advertising identifier to personalize ads and measure their performance across other companies’ apps and websites. You can change this permission in Settings under Privacy &amp; Security → Tracking.</p>
+    <p>In this iOS version, the app skips banners if it cannot confirm regional consent or if tracking permission is denied, restricted or unavailable. Guide and Shelf work without ads on both platforms.</p>
 
     <h2>Data transmission</h2>
     <p>In the app release, Glass Skin Routine does not intentionally transmit your focus choices, Shelf products, notes, or Daily routine helper data off your device.</p>
-    <p>The app does not include analytics SDK, developer-operated tracking SDK, backend sync, or account login.</p>
+    <p>The app has no separate app analytics SDK, developer-operated tracking SDK, backend sync or account login.</p>
     <p>Optional feedback is the limited exception described below. Other network features require updated disclosures before release.</p>
 
     <h2>Permissions</h2>
-    <p>The app release does not request access to your camera, photos, face data, contacts, location, microphone, SMS, Health Connect, health records, or tracking permission.</p>
+    <p>The app release does not request access to your camera, photos, face data, contacts, location, microphone, SMS, Health Connect, or health records.</p>
 
     <h2>Privacy and safety boundaries</h2>
     <p>Glass Skin Routine provides general cosmetic guidance, skin goals chosen by the user, ingredient clues, and layering cues.</p>
@@ -82,7 +86,7 @@
     <p>For serious, persistent, or medical skin concerns, consult a qualified professional.</p>
 
     <h2>Optional Feedback</h2>
-    <p>Only when you tap Send, the app sends your selected feedback category and message, app version/build, Android or iOS platform, display language, and a randomly generated submission receipt to MeOnMesh over HTTPS. The receipt identifies a submission, not a person or device. The current form does not attach a guide ID; a future contextual form must disclose that separately.</p>
+    <p>Only when you tap Send, the app sends your selected feedback category and message, app version/build, Android or iOS platform, display language, and a randomly generated submission receipt to MeOnMesh over HTTPS. The receipt identifies a submission, not a person or device. The form does not attach a guide ID.</p>
     <p>Feedback is used to review issues and improve the app. It is stored in a private administrator inbox on the MeOnMesh server, not forwarded by email or published. No name, email, account or stable device identifier is requested. Shelf products, product notes, routines, focus choices and search history are not attached. Please do not include personal, health or other sensitive information in free text. We cannot provide individual replies without contact information.</p>
     <p>Feedback has a 90-day retention period and can be removed sooner by the administrator. Expired records are removed by scheduled cleanup and before inbox reads. Server snapshots, if configured by the hosting provider, may have separate retention. The feedback database does not store IP addresses; the web server temporarily uses IP addresses for abuse rate limiting. Feedback-route access logs are disabled, but infrastructure security logs may exist.</p>
     <p>An unsent draft stays in application memory while the app is running; it is not saved to local storage. Closing the app may discard it. No draft is transmitted before Send. Network failures keep the draft for retry while the app remains running.</p>
